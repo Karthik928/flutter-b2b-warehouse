@@ -409,28 +409,4 @@ flutter pub get
 flutter emulators
 
 # Launch specific emulator
-flutter emulators launch <emulator_id>
-```
-
----
-
-## Contributing
-
-This is a portfolio project. For inquiries or improvements, contact the developer.
-
----
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## Contact & Portfolio
-
-**Developer**: [Your Name / GitHub Profile]  
-**Project**: DSB Seals - Warehouse Management Application  
-**Technologies**: Flutter, Dart, Riverpod, Dio, Firebase (optional)  
-**Timeline**: [Project Duration]
-
-For more projects, visit: [Your GitHub Profile / Portfolio Website]
+flutter emulators launch <emulator_id> 
