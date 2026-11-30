@@ -1,4 +1,4 @@
-# DSB Seals - Warehouse Management Application
+# Warehouse Management Application
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.8%2B-blue)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.8.1%2B-0175C2)](https://dart.dev)
@@ -6,7 +6,7 @@
 
 ## Project Overview
 
-DSB Seals is a comprehensive Flutter-based warehouse management application designed for enterprise-level product and order management. The app enables authenticated warehouse employees to browse a centralized product catalog organized by categories and subcategories, manage shopping carts with real-time quantity adjustments, place orders, and track order history. Built with a focus on reliability, offline resilience, and intuitive UX, the application integrates with a remote backend API while maintaining secure token-based authentication and sophisticated error recovery mechanisms.
+This is a comprehensive Flutter-based warehouse management application designed for enterprise-level product and order management. The app enables authenticated warehouse employees to browse a centralized product catalog organized by categories and subcategories, manage shopping carts with real-time quantity adjustments, place orders, and track order history. Built with a focus on reliability, offline resilience, and intuitive UX, the application integrates with a remote backend API while maintaining secure token-based authentication and sophisticated error recovery mechanisms.
 
 ---
 
